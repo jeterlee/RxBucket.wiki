@@ -20,8 +20,8 @@
 11|[**otto**](https://github.com/square/otto)|v1.3.8|详细见[1.11、otto专题](https://github.com/jeterlee/RxBucket/wiki/1.11%E3%80%81otto%E4%B8%93%E9%A2%98)
 12|[**AndroidEventBus**](https://github.com/hehonghui/AndroidEventBus)|v1.0.5.1|详细见[1.12、AndroidEventBus专题](https://github.com/jeterlee/RxBucket/wiki/1.12%E3%80%81AndroidEventBus%E4%B8%93%E9%A2%98)
 13|[**RxFile**](https://github.com/pavlospt/RxFile)|[![Download](https://api.bintray.com/packages/pavlospt/android-libraries/RxFile/images/download.svg)](https://bintray.com/pavlospt/android-libraries/RxFile/_latestVersion)|详细见[2.1、RxFile专题](https://github.com/jeterlee/RxBucket/wiki/2.1%E3%80%81RxFile%E4%B8%93%E9%A2%98)
-14|[**RxRetroJsoup**](https://github.com/florent37/RxRetroJsoup)|详细见[2.2、RxRetroJsoup专题](https://github.com/jeterlee/RxBucket/wiki/2.2%E3%80%81RxRetroJsoup%E4%B8%93%E9%A2%98)
-|15|[**RxCache**](https://github.com/VictorAlbertos/RxCache)|详细见[2.3、RxCache专题](https://github.com/jeterlee/RxBucket/wiki/2.3%E3%80%81RxCache%E4%B8%93%E9%A2%98)|
-|16|[**RxDocs**](https://github.com/mcxiaoke/RxDocs)|详细见[2.4、RxDocs专题](https://github.com/jeterlee/RxBucket/wiki/2.4%E3%80%81RxDocs%E4%B8%93%E9%A2%98)|
-|17|[**RxJava2Interop**](https://github.com/akarnokd/RxJava2Interop)|详细见[2.5、RxJava2Interop专题](https://github.com/jeterlee/RxBucket/wiki/2.5%E3%80%81RxJava2Interop%E4%B8%93%E9%A2%98)|
-|18|[**RxUnfurl**](https://github.com/Schinizer/RxUnfurl)|详细见[2.6、RxUnfurl专题](https://github.com/jeterlee/RxBucket/wiki/2.6%E3%80%81RxUnfurl%E4%B8%93%E9%A2%98)|
+14|[**RxRetroJsoup**](https://github.com/florent37/RxRetroJsoup)|[![Download](https://api.bintray.com/packages/florent37/maven/retrojsoup-compiler/images/download.svg)](https://bintray.com/florent37/maven/retrojsoup-compiler/_latestVersion)|详细见[2.2、RxRetroJsoup专题](https://github.com/jeterlee/RxBucket/wiki/2.2%E3%80%81RxRetroJsoup%E4%B8%93%E9%A2%98)
+15|[**RxCache**](https://github.com/VictorAlbertos/RxCache)|v1.8.0|详细见[2.3、RxCache专题](https://github.com/jeterlee/RxBucket/wiki/2.3%E3%80%81RxCache%E4%B8%93%E9%A2%98)
+16|[**RxDocs**](https://github.com/mcxiaoke/RxDocs)||详细见[2.4、RxDocs专题](https://github.com/jeterlee/RxBucket/wiki/2.4%E3%80%81RxDocs%E4%B8%93%E9%A2%98)
+17|[**RxJava2Interop**](https://github.com/akarnokd/RxJava2Interop)|[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.akarnokd/rxjava2-interop/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.akarnokd/rxjava2-interop)|详细见[2.5、RxJava2Interop专题](https://github.com/jeterlee/RxBucket/wiki/2.5%E3%80%81RxJava2Interop%E4%B8%93%E9%A2%98)
+18|[**RxUnfurl**](https://github.com/Schinizer/RxUnfurl)||详细见[2.6、RxUnfurl专题](https://github.com/jeterlee/RxBucket/wiki/2.6%E3%80%81RxUnfurl%E4%B8%93%E9%A2%98)
