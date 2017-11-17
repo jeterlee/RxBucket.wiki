@@ -7,7 +7,7 @@
 ## 常用的Rx系列
 |No.|Name|Version|Remark|
 |:-:|:--:|:-----:|:----:|
-1|[**RxJava**](https://github.com/ReactiveX/RxJava)|详细见[1.1、RxJava专题](https://github.com/jeterlee/RxBucket/wiki/1.1%E3%80%81RxJava%E4%B8%93%E9%A2%98)
+1|[**RxJava**](https://github.com/ReactiveX/RxJava)|<a href='http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22io.reactivex.rxjava2%22%20a%3A%22rxjava%22'><img src='http://img.shields.io/maven-central/v/io.reactivex.rxjava2/rxjava.svg'></a>|详细见[1.1、RxJava专题](https://github.com/jeterlee/RxBucket/wiki/1.1%E3%80%81RxJava%E4%B8%93%E9%A2%98)
 2|[**RxAndroid**](https://github.com/ReactiveX/RxAndroid)|<a href='http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22io.reactivex.rxjava2%22%20a%3A%22rxandroid%22'><img src='http://img.shields.io/maven-central/v/io.reactivex.rxjava2/rxandroid.svg'></a>|详细见[1.2、RxAndroid专题](https://github.com/jeterlee/RxBucket/wiki/1.2%E3%80%81RxAndroid%E4%B8%93%E9%A2%98)
 |3|[**RxBinding**](https://github.com/JakeWharton/RxBinding)|详细见[1.3、RxBinding专题](https://github.com/jeterlee/RxBucket/wiki/1.3%E3%80%81RxBinding%E4%B8%93%E9%A2%98)|
 |4|[**RxLifecycle**](https://github.com/trello/RxLifecycle)|详细见[1.4、RxLifecycle专题](https://github.com/jeterlee/RxBucket/wiki/1.4%E3%80%81RxLifecycle%E4%B8%93%E9%A2%98)|
