@@ -15,12 +15,12 @@
 6|[**RxActivityResult**](https://github.com/nekocode/RxActivityResult)|[![Release](https://img.shields.io/github/release/nekocode/RxActivityResult.svg?label=Jitpack)](https://jitpack.io/#nekocode/RxActivityResult)|详细见[1.6、RxActivityResult专题](https://github.com/jeterlee/RxBucket/wiki/1.6%E3%80%81RxActivityResult%E4%B8%93%E9%A2%98)
 7|[**RxHelper**](https://github.com/jeterlee/RxHelper)||详细见[1.7、RxHelper专题](https://github.com/jeterlee/RxBucket/wiki/1.7%E3%80%81RxHelper%E4%B8%93%E9%A2%98)
 8|[**RxTools**](https://github.com/vondear/RxTools)| [![RxTools](https://jitpack.io/v/vondear/RxTools.svg)](https://jitpack.io/#vondear/RxTools)|详细见[1.8、RxTools专题](https://github.com/jeterlee/RxBucket/wiki/1.8%E3%80%81RxTools%E4%B8%93%E9%A2%98)
-|9|[**JRxBus2**](https://github.com/Jasonzhou613/JRxBus2)|详细见[1.9、JRxBus2专题](https://github.com/jeterlee/RxBucket/wiki/1.9%E3%80%81JRxBus2%E4%B8%93%E9%A2%98)|
-|10|[**EventBus**](https://github.com/greenrobot/EventBus)|详细见[1.10、EventBus专题](https://github.com/jeterlee/RxBucket/wiki/1.10%E3%80%81EventBus%E4%B8%93%E9%A2%98)|
-|11|[**otto**](https://github.com/square/otto)|详细见[1.11、otto专题](https://github.com/jeterlee/RxBucket/wiki/1.11%E3%80%81otto%E4%B8%93%E9%A2%98)|
-|12|[**AndroidEventBus**](https://github.com/hehonghui/AndroidEventBus)|详细见[1.12、AndroidEventBus专题](https://github.com/jeterlee/RxBucket/wiki/1.12%E3%80%81AndroidEventBus%E4%B8%93%E9%A2%98)|
-|13|[**RxFile**](https://github.com/pavlospt/RxFile)|详细见[2.1、RxFile专题](https://github.com/jeterlee/RxBucket/wiki/2.1%E3%80%81RxFile%E4%B8%93%E9%A2%98)|
-|14|[**RxRetroJsoup**](https://github.com/florent37/RxRetroJsoup)|详细见[2.2、RxRetroJsoup专题](https://github.com/jeterlee/RxBucket/wiki/2.2%E3%80%81RxRetroJsoup%E4%B8%93%E9%A2%98)|
+9|[**JRxBus2**](https://github.com/Jasonzhou613/JRxBus2)|v1.0.2|详细见[1.9、JRxBus2专题](https://github.com/jeterlee/RxBucket/wiki/1.9%E3%80%81JRxBus2%E4%B8%93%E9%A2%98)
+10|[**EventBus**](https://github.com/greenrobot/EventBus)|<a href="https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.greenrobot%22%20AND%20a%3A%22eventbus%22"><img src="https://img.shields.io/maven-central/v/org.greenrobot/eventbus.svg"></a>|详细见[1.10、EventBus专题](https://github.com/jeterlee/RxBucket/wiki/1.10%E3%80%81EventBus%E4%B8%93%E9%A2%98)
+11|[**otto**](https://github.com/square/otto)|v1.3.8|详细见[1.11、otto专题](https://github.com/jeterlee/RxBucket/wiki/1.11%E3%80%81otto%E4%B8%93%E9%A2%98)
+12|[**AndroidEventBus**](https://github.com/hehonghui/AndroidEventBus)|v1.0.5.1|详细见[1.12、AndroidEventBus专题](https://github.com/jeterlee/RxBucket/wiki/1.12%E3%80%81AndroidEventBus%E4%B8%93%E9%A2%98)
+13|[**RxFile**](https://github.com/pavlospt/RxFile)|[![Download](https://api.bintray.com/packages/pavlospt/android-libraries/RxFile/images/download.svg)](https://bintray.com/pavlospt/android-libraries/RxFile/_latestVersion)|详细见[2.1、RxFile专题](https://github.com/jeterlee/RxBucket/wiki/2.1%E3%80%81RxFile%E4%B8%93%E9%A2%98)
+14|[**RxRetroJsoup**](https://github.com/florent37/RxRetroJsoup)|详细见[2.2、RxRetroJsoup专题](https://github.com/jeterlee/RxBucket/wiki/2.2%E3%80%81RxRetroJsoup%E4%B8%93%E9%A2%98)
 |15|[**RxCache**](https://github.com/VictorAlbertos/RxCache)|详细见[2.3、RxCache专题](https://github.com/jeterlee/RxBucket/wiki/2.3%E3%80%81RxCache%E4%B8%93%E9%A2%98)|
 |16|[**RxDocs**](https://github.com/mcxiaoke/RxDocs)|详细见[2.4、RxDocs专题](https://github.com/jeterlee/RxBucket/wiki/2.4%E3%80%81RxDocs%E4%B8%93%E9%A2%98)|
 |17|[**RxJava2Interop**](https://github.com/akarnokd/RxJava2Interop)|详细见[2.5、RxJava2Interop专题](https://github.com/jeterlee/RxBucket/wiki/2.5%E3%80%81RxJava2Interop%E4%B8%93%E9%A2%98)|
