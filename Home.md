@@ -24,4 +24,4 @@
 15|[**RxCache**](https://github.com/VictorAlbertos/RxCache)|v1.8.0|详细见[2.3、RxCache专题](https://github.com/jeterlee/RxBucket/wiki/2.3%E3%80%81RxCache%E4%B8%93%E9%A2%98)
 16|[**RxDocs**](https://github.com/mcxiaoke/RxDocs)||详细见[2.4、RxDocs专题](https://github.com/jeterlee/RxBucket/wiki/2.4%E3%80%81RxDocs%E4%B8%93%E9%A2%98)
 17|[**RxJava2Interop**](https://github.com/akarnokd/RxJava2Interop)|[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.akarnokd/rxjava2-interop/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.akarnokd/rxjava2-interop)|详细见[2.5、RxJava2Interop专题](https://github.com/jeterlee/RxBucket/wiki/2.5%E3%80%81RxJava2Interop%E4%B8%93%E9%A2%98)
-18|[**RxUnfurl**](https://github.com/Schinizer/RxUnfurl)||详细见[2.6、RxUnfurl专题](https://github.com/jeterlee/RxBucket/wiki/2.6%E3%80%81RxUnfurl%E4%B8%93%E9%A2%98)
+18|[**RxUnfurl**](https://github.com/Schinizer/RxUnfurl)|[![Download](https://api.bintray.com/packages/schinizer/maven/RxUnfurl/images/download.svg) ](https://bintray.com/schinizer/maven/RxUnfurl/_latestVersion)|详细见[2.6、RxUnfurl专题](https://github.com/jeterlee/RxBucket/wiki/2.6%E3%80%81RxUnfurl%E4%B8%93%E9%A2%98)
