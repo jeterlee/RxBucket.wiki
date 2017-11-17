@@ -13,8 +13,8 @@
 4|[**RxLifecycle**](https://github.com/trello/RxLifecycle)|v2.2.1|详细见[1.4、RxLifecycle专题](https://github.com/jeterlee/RxBucket/wiki/1.4%E3%80%81RxLifecycle%E4%B8%93%E9%A2%98)
 5|[**RxPermissions**](https://github.com/tbruyelle/RxPermissions)|v0.9.4|详细见[1.5、RxPermissions专题](https://github.com/jeterlee/RxBucket/wiki/1.5%E3%80%81RxPermissions%E4%B8%93%E9%A2%98)
 6|[**RxActivityResult**](https://github.com/nekocode/RxActivityResult)|[![Release](https://img.shields.io/github/release/nekocode/RxActivityResult.svg?label=Jitpack)](https://jitpack.io/#nekocode/RxActivityResult)|详细见[1.6、RxActivityResult专题](https://github.com/jeterlee/RxBucket/wiki/1.6%E3%80%81RxActivityResult%E4%B8%93%E9%A2%98)
-|7|[**RxHelper**](https://github.com/jeterlee/RxHelper)|详细见[1.7、RxHelper专题](https://github.com/jeterlee/RxBucket/wiki/1.7%E3%80%81RxHelper%E4%B8%93%E9%A2%98)|
-|8|[**RxTools**](https://github.com/vondear/RxTools)|详细见[1.8、RxTools专题](https://github.com/jeterlee/RxBucket/wiki/1.8%E3%80%81RxTools%E4%B8%93%E9%A2%98)|
+7|[**RxHelper**](https://github.com/jeterlee/RxHelper)||详细见[1.7、RxHelper专题](https://github.com/jeterlee/RxBucket/wiki/1.7%E3%80%81RxHelper%E4%B8%93%E9%A2%98)
+8|[**RxTools**](https://github.com/vondear/RxTools)| [![RxTools](https://jitpack.io/v/vondear/RxTools.svg)](https://jitpack.io/#vondear/RxTools)|详细见[1.8、RxTools专题](https://github.com/jeterlee/RxBucket/wiki/1.8%E3%80%81RxTools%E4%B8%93%E9%A2%98)
 |9|[**JRxBus2**](https://github.com/Jasonzhou613/JRxBus2)|详细见[1.9、JRxBus2专题](https://github.com/jeterlee/RxBucket/wiki/1.9%E3%80%81JRxBus2%E4%B8%93%E9%A2%98)|
 |10|[**EventBus**](https://github.com/greenrobot/EventBus)|详细见[1.10、EventBus专题](https://github.com/jeterlee/RxBucket/wiki/1.10%E3%80%81EventBus%E4%B8%93%E9%A2%98)|
 |11|[**otto**](https://github.com/square/otto)|详细见[1.11、otto专题](https://github.com/jeterlee/RxBucket/wiki/1.11%E3%80%81otto%E4%B8%93%E9%A2%98)|
